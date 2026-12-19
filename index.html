@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SA Visuals creates modern, creative and professional graphic designs for brands, businesses and creators.">
+<title>SA Visuals | Creative Design Studio</title>
+<style>
+:root{--bg:#080b13;--panel:#101726;--muted:#aab4c6;--gold:#f5c76a;--blue:#69a7ff;--white:#f8faff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080b13ef;border-bottom:1px solid #ffffff15;backdrop-filter:blur(14px)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.04em;font-size:1.25rem}.brand span{color:var(--gold)}.navlinks{display:flex;gap:25px;color:#c6cede;font-size:.92rem}.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;background:linear-gradient(110deg,#f6d58c,#d99b35);color:#15100a;font-weight:800;box-shadow:0 8px 30px #e5ac4930}.btn.outline{background:transparent;border:1px solid #ffffff35;color:white;box-shadow:none}
+.hero{padding:90px 0 75px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 35%,#19345c80,transparent 38%),radial-gradient(ellipse at 20% 5%,#75501c35,transparent 32%)}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.76rem}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}.hero p{color:#c0cada;max-width:590px;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.hero-art{min-height:360px;position:relative;display:grid;place-items:center}.orbit{width:310px;height:310px;border:1px solid #e9bb6550;border-radius:50%;position:absolute;box-shadow:0 0 70px #dca33b20,inset 0 0 60px #dca33b10}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #7eb8ff40;border-radius:50%;inset:25px}.orbit:after{inset:55px;border-color:#e9bb6550}.hero-logo{position:relative;text-align:center;padding:36px 28px;border:1px solid #f3c76b80;border-radius:24px;background:linear-gradient(145deg,#172235,#090d16);box-shadow:0 25px 80px #0009}.hero-logo strong{display:block;font-size:2.5rem;letter-spacing:.05em}.hero-logo strong span{color:var(--gold)}.hero-logo small{letter-spacing:.25em;color:#c7d0df}
+.floating{position:absolute;padding:12px 16px;border-radius:12px;background:#111b2c;border:1px solid #ffffff24;color:#dce7fa;font-weight:700;box-shadow:0 15px 35px #0008}.f1{top:35px;left:0}.f2{right:0;top:85px}.f3{bottom:30px;left:15px}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:10px 0}.section-head p{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{padding:24px;border:1px solid #ffffff16;border-radius:18px;background:linear-gradient(145deg,#131e30,#0d1320);min-height:190px}.ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:#f0bd5b18;color:var(--gold);font-size:1.35rem}.service h3{margin:15px 0 5px}.service p{color:var(--muted);font-size:.93rem;margin:0}
+.portfolio{background:linear-gradient(180deg,#0a0f1a,#0c1320)}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.artcard{border-radius:18px;overflow:hidden;background:#151e2d;border:1px solid #ffffff1a}.art{height:245px;padding:18px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.art small{letter-spacing:.2em;font-weight:800}.art h3{font-size:2rem;line-height:1.03;margin:12px 0}.art p{font-size:.78rem;letter-spacing:.1em}.art .stamp{border:1px solid currentColor;padding:7px 12px;display:inline-block;font-size:.7rem;letter-spacing:.12em}.art1{background:radial-gradient(circle at 70% 20%,#f5ca7a,#a84f28 38%,#24152a 80%);color:#fff7e9}.art2{background:linear-gradient(135deg,#071c36,#146c83);color:#e8fbff}.art2 h3{font-size:2.4rem}.art3{background:linear-gradient(145deg,#f7e8d5,#d5a77d);color:#442b25}.art3 h3{font-family:Georgia,serif}.art4{background:linear-gradient(135deg,#211b42,#8c4eae);color:#fff}.art5{background:linear-gradient(135deg,#101c20,#496b56);color:#e9f8e8}.art6{background:linear-gradient(135deg,#151515,#5b4325);color:#ffe8b5}.art-label{padding:15px 17px;font-weight:700}.art-label span{display:block;color:var(--muted);font-weight:400;font-size:.86rem}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:20px;border-radius:16px;background:#101827;border:1px solid #ffffff14}.step b{color:var(--gold);font-size:.8rem;letter-spacing:.12em}.step h3{margin:9px 0 5px}.step p{color:var(--muted);font-size:.9rem;margin:0}
+.cta{padding:55px 35px;border-radius:26px;text-align:center;background:radial-gradient(circle at 20% 0%,#6a4a1e66,transparent 40%),linear-gradient(120deg,#17253b,#111522);border:1px solid #e9bd6550}.cta h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0}.cta p{color:#c2ccda}.cta .btn{margin-top:14px}
+footer{padding:28px 0;border-top:1px solid #ffffff16;color:#9ba8bb;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.services,.gallery{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+@media(max-width:520px){.hero{padding:65px 0 45px}.hero-art{transform:scale(.88);margin:-10px 0}.services,.gallery{grid-template-columns:1fr}.art{height:230px}.process{grid-template-columns:1fr}section{padding:58px 0}.cta{padding:38px 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">SA <span>VISUALS</span></a>
+<div class="navlinks"><a href="#services">Services</a><a href="#work">Our Designs</a><a href="#process">How It Works</a></div>
+<a class="btn" href="https://wa.me/918959877523?text=Hi%20SA%20Visuals%2C%20I%27m%20interested%20in%20your%20design%20services." target="_blank" rel="noopener">Let's Talk ↗</a>
+</nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Creative Design Studio</div><h1>Make your brand <em>unforgettable.</em></h1>
+<p>We turn ideas into eye-catching visuals. Creative, modern and professional designs for businesses, brands and content creators — at affordable prices.</p>
+<div class="actions"><a class="btn" href="#work">Explore Our Designs</a><a class="btn outline" href="https://wa.me/918959877523?text=Hi%20SA%20Visuals%2C%20I%27d%20like%20to%20discuss%20a%20design%20project." target="_blank" rel="noopener">WhatsApp Us</a></div>
+</div>
+<div class="hero-art"><div class="orbit"></div><div class="floating f1">✦ BRAND IDENTITY</div><div class="floating f2">✧ SOCIAL DESIGN</div><div class="floating f3">◈ CREATIVE IDEAS</div><div class="hero-logo"><strong>SA <span>VISUALS</span></strong><small>DESIGN • CREATE • INSPIRE</small></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What We Create</div><h2>Design services for every idea.</h2><p>From a memorable logo to a complete promotional campaign, we help your message stand out.</p></div>
+<div class="services">
+<div class="service"><div class="ico">✦</div><h3>Logo &amp; Branding</h3><p>Distinctive logos and cohesive visual identities that give your brand a memorable look.</p></div>
+<div class="service"><div class="ico">▧</div><h3>Social Media Posters</h3><p>Scroll-stopping posts, stories and promotional creatives for your social platforms.</p></div>
+<div class="service"><div class="ico">♡</div><h3>Wedding Invitations</h3><p>Elegant invitation designs for weddings and special celebrations.</p></div>
+<div class="service"><div class="ico">▣</div><h3>Business Advertisements</h3><p>Clear, attractive advertisements to showcase your products, offers and services.</p></div>
+<div class="service"><div class="ico">✧</div><h3>Promotional Posters</h3><p>Event, launch and campaign posters designed to catch attention.</p></div>
+<div class="service"><div class="ico">▶</div><h3>YouTube &amp; Video Creatives</h3><p>Eye-catching thumbnails and promotional video edits for creators.</p></div>
+</div></div></section>
+<section class="portfolio" id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">Creative Showcase</div><h2>Ideas, turned into visuals.</h2><p>A preview of the styles and design categories we create. Sample concepts are illustrative.</p></div>
+<div class="gallery">
+<div class="artcard"><div class="art art1"><div><small>THE SIGNATURE COLLECTION</small><h3>OWN<br>YOUR<br>IDENTITY</h3><span class="stamp">BRAND CONCEPT</span></div></div><div class="art-label">Brand Identity <span>Logo &amp; branding concept</span></div></div>
+<div class="artcard"><div class="art art2"><div><small>MAKE EVERY POST COUNT</small><h3>CREATE<br>THE BUZZ.</h3><p>SOCIAL MEDIA CAMPAIGN</p></div></div><div class="art-label">Social Media Creative <span>Modern social post concept</span></div></div>
+<div class="artcard"><div class="art art3"><div><small>TOGETHER, ALWAYS</small><h3>Save<br>the Date</h3><p>AN INVITATION TO CELEBRATE</p></div></div><div class="art-label">Wedding Invitation <span>Elegant invitation concept</span></div></div>
+<div class="artcard"><div class="art art4"><div><small>NEW DROP • LIMITED OFFER</small><h3>MAKE<br>IT YOURS</h3><span class="stamp">PROMO CAMPAIGN</span></div></div><div class="art-label">Promotional Poster <span>Launch and event concept</span></div></div>
+<div class="artcard"><div class="art art5"><div><small>FRESH • LOCAL • DELICIOUS</small><h3>GOOD<br>FOOD.<br>GOOD MOOD.</h3><p>RESTAURANT AD CONCEPT</p></div></div><div class="art-label">Business Advertisement <span>Food business concept</span></div></div>
+<div class="artcard"><div class="art art6"><div><small>WATCH • CREATE • REPEAT</small><h3>THE<br>ULTIMATE<br>STORY</h3><span class="stamp">VIDEO THUMBNAIL</span></div></div><div class="art-label">Creator Thumbnail <span>YouTube design concept</span></div></div>
+</div></div></section>
+<section id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple &amp; Smooth</div><h2>How it works.</h2><p>A straightforward process from your first message to the final design.</p></div>
+<div class="process">
+<div class="step"><b>01 / BRIEF</b><h3>Tell us your idea</h3><p>Share your design type, content, references and preferred style.</p></div>
+<div class="step"><b>02 / CONCEPT</b><h3>We create</h3><p>We develop a visual concept based on your requirements.</p></div>
+<div class="step"><b>03 / REVIEW</b><h3>Review &amp; refine</h3><p>Check the draft and share any agreed changes.</p></div>
+<div class="step"><b>04 / DELIVERY</b><h3>Receive your design</h3><p>Get the final agreed files in the required format.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="cta"><div class="eyebrow">Let's Create Something Great</div><h2>Your idea deserves great design.</h2><p>For paid work, project enquiries and collaborations, message us on WhatsApp.</p><a class="btn" href="https://wa.me/918959877523?text=Hi%20SA%20Visuals%2C%20I%27d%20like%20to%20enquire%20about%20paid%20design%20work." target="_blank" rel="noopener">Message on WhatsApp ↗</a><p style="margin-bottom:0;font-weight:700;color:#f5c76a">+91 89598 77523</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:#fff">SA VISUALS</strong> · Design • Create • Inspire</div><div>Creative. Modern. Professional.</div><div>© <span id="year">2026</span> SA Visuals. All rights reserved.</div></div></footer>
+</body></html>
